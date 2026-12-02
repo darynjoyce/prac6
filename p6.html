@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Solution Provider</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f0ff;
+            color: #29213d;
+        }
+
+        /* Static Position */
+        header {
+            background-color: #30105e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            position: static;
+        }
+
+        /* Sticky Position */
+        nav {
+            background-color: #6b21a8;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .navbar a:hover {
+            background-color: #ec4899;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #d8c5ed;
+        }
+
+        h2 {
+            color: #6b21a8;
+        }
+
+        /* Relative Position */
+        .relative-box {
+            position: relative;
+            left: 20px;
+            background-color: #f3e8ff;
+            padding: 15px;
+            width: 80%;
+            border-left: 5px solid #9333ea;
+        }
+
+        /* Absolute Position */
+        .absolute-container {
+            position: relative;
+            height: 150px;
+            background-color: #fce7f3;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .absolute-box {
+            position: absolute;
+            right: 20px;
+            bottom: 15px;
+            background-color: #ec4899;
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+        }
+
+        /* Fixed Position */
+        .fixed-box {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: #30105e;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            z-index: 200;
+        }
+
+        footer {
+            background-color: #30105e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            section {
+                margin: 12px;
+                padding: 20px;
+            }
+
+            .relative-box {
+                left: 0;
+                width: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>AI Solution Provider</h1>
+    <p>Smart Technology for a Better Future</p>
+</header>
+
+<nav>
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#relative">Relative</a>
+        <a href="#absolute">Absolute</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section id="home">
+    <h2>Welcome to AI Solutions</h2>
+    <p>We provide innovative Artificial Intelligence solutions
+    to make businesses smarter and more efficient.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Our company develops intelligent systems using modern AI
+    technologies to solve real-world problems.</p>
+</section>
+
+<section>
+    <h2>Static Positioning</h2>
+    <p>This paragraph uses the default static position.
+    It appears in the normal flow of the webpage.</p>
+</section>
+
+<section id="relative">
+    <h2>Relative Positioning</h2>
+    <div class="relative-box">
+        This box is moved 20 pixels to the right from its normal position.
+    </div>
+</section>
+
+<section id="absolute">
+    <h2>Absolute Positioning</h2>
+    <div class="absolute-container">
+        <p>This is the parent container.</p>
+        <div class="absolute-box">
+            AI Technology
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Sticky Positioning</h2>
+    <p>The navigation menu at the top uses sticky positioning.
+    Scroll the page to see it remain at the top.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@aisolutions.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<div class="fixed-box">
+    Contact AI Support
+</div>
+
+<footer>
+    <p>© 2026 AI Solution Provider. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
